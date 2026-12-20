@@ -28,5 +28,5 @@ Windows：安装 Python 3.12（64 位，含 pip 和 venv），双击 `安装依�
 
 ## 许可
 
-项目代码采用 MIT License；第三方依赖和数据服务分别适用其自身许可和服务条款。
+本项目自本次许可变更起，项目自身代码采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。详见 `LICENSE` 第 2 节。此前已按 MIT 发布的版本不受此次变更影响；第三方依赖和数据服务仍适用其各自的许可和服务条款。
 
