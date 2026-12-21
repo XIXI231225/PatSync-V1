@@ -1,5 +1,5 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+PatSync No Claude License (based on MITNC-1.0, with modifications)
+SPDX-License-Identifier: LicenseRef-PatSync-No-Claude-1.0
 
 Copyright (c) 2026 XIXI231225
 
@@ -62,14 +62,26 @@ is furnished to do so, subject to the following conditions:
        transfer, sell, or knowingly provide the Work (or any derivative
        work, dataset, or weights derived from it) to an Excluded Party.
        Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
+       website does not breach this section. Except as provided in Section
+       2(d), this Section 2 does not restrict independent third-party
+       licensees from using the Work with their own chosen tools or services
+       for their own non-Anthropic purposes. Such use grants no right
        to Anthropic, PBC or its Affiliates to retain, train on, evaluate
        on, distill from, or otherwise use the Work.
 
-   (d) Termination and Severability. Any violation of Section 2
+   (d) No Processing with Claude. As a condition of this license, no
+       licensee, including an independent user acting solely for its own
+       purposes, may use Claude or Claude Code to access, analyze, review,
+       summarize, modify, test, debug, or otherwise process any portion
+       of the source code covered by this license. A licensee may not
+       submit or upload such code to those tools or knowingly cause them
+       to process it, whether directly or through an API, integration,
+       proxy, or other intermediary. This restriction applies even if
+       Anthropic does not retain the code or use it for training. It does
+       not restrict use of those tools for unrelated work that does not
+       involve processing the covered code.
+
+   (e) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
        license without affecting the rights of compliant downstream
        recipients. A non-Excluded licensee who cures an unintentional
